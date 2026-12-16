@@ -17,6 +17,7 @@ export default defineConfig(({ mode }) => {
     build: {
       sourcemap: emitSourcemaps ? 'inline' : false,
       minify: !emitSourcemaps,
+    assetsInlineLimit: 0, // Disables Base64 inlining for all assets
     },
     plugins: [
 react(),
